@@ -23,21 +23,21 @@ My name is Frank Tsai, I'm a software engineer and data enthusiast. I like learn
 [![github](https://shields.io/badge/github-000000?logo=github&style=for-the-badge)](https://github.com/kl23711579)
 ![blog](https://shields.io/badge/-kl23711579.github.io-4B1A06?logo=amp&style=for-the-badge)
 
-<a href="https://github.com/kl23711579/github-readme-stats">
+<a href="https://github.com/mingbara/github-readme-stats">
   <img align="center" height="137px" src="https://github-stats-extended.vercel.app/api?username=mingbara&hide_title=true&show_icons=true&include_all_commits=true&theme=midnight-purple" />
 </a>
-<a href="https://github.com/kl23711579">
+<a href="https://github.com/mingbara">
   <img align="center" height="137px" src="https://github-stats-extended.vercel.app/api/top-langs?username=mingbara&layout=compact&hide_title=true&langs_count=8&hide_values=true&theme=midnight-purple" />
 </a>
 
 ---
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=kl23711579&theme=shadow-purple&timezone=AEST)](https://git.io/streak-stats)
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=mingbara&theme=shadow-purple&timezone=AEST)](https://git.io/streak-stats)
 
 ---
 
-[<img align="left" width="400" alt="🦑" src="https://github.com/kl23711579/metrics/blob/main/metrics.plugin.isoclander.svg">](https://github.com/kl23711579)
-[<img align="left" width="400" alt="🦑" src="https://github.com/kl23711579/metrics/blob/main/metrics.terminal.svg">](https://github.com/kl23711579)
+[<img align="left" width="400" alt="🦑" src="https://github.com/mingbara/metrics/blob/main/metrics.plugin.isoclander.svg">](https://github.com/mingbara)
+[<img align="left" width="400" alt="🦑" src="https://github.com/mingbara/metrics/blob/main/metrics.terminal.svg">](https://github.com/mingbara)
 
 
 <!--
