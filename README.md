@@ -32,7 +32,7 @@ My name is Frank Tsai, I'm a software engineer and data enthusiast. I like learn
 
 ---
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=kl23711579&theme=buefy)](https://git.io/streak-stats)
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=kl23711579&theme=shadow-purple&timezone=AEST)](https://git.io/streak-stats)
 
 ---
 
