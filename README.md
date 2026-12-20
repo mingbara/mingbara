@@ -23,6 +23,7 @@ My name is Frank Tsai, I'm a software engineer and data enthusiast. I like learn
 [![github](https://shields.io/badge/github-000000?logo=github&style=for-the-badge)](https://github.com/kl23711579)
 ![blog](https://shields.io/badge/-kl23711579.github.io-4B1A06?logo=amp&style=for-the-badge)
 
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=mingbara&hide_title=true&show_icons=true&include_all_commits=true&theme=ambient_gradient)](https://github-stats-extended.vercel.app/api?username=mingbara&hide_title=true&show_icons=true&include_all_commits=true&theme=ambient_gradient)
 
 <a href="https://github.com/kl23711579/github-readme-stats">
   <img align="center" height="137px" src="https://github-readme-stats.vercel.app/api?username=kl23711579&show_icons=true&theme=buefy&hide=contribs,prs&bg_color=1,FF6355,FBA949,FAE442,B8F9A2&icon_color=8b1ec4&title_color=272727&text_color=272727" />
